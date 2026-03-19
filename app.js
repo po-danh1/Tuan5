@@ -27,8 +27,7 @@ app.use("/roles",roleRoutes)
 app.use('/api/v1/products', require('./routes/products'))
 app.use('/api/v1/categories', require('./routes/categories'))
 
-mongoose.connect('mongodb://localhost:27017/');
-mongoose.connection.on('connected', function () {
+mongoose.connect('mongodb+srv://nguyendanh9991:%40Danh2004@cluster0.k43ky4q.mongodb.net/test');mongoose.connection.on('connected', function () {
   console.log("connected");
 })
 mongoose.connection.on('disconnecting', function () {
